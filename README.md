@@ -1,16 +1,44 @@
-## Hi there 👋
+# Olá! Eu sou Bruno Mussa 👋
 
-<!--
-**bruno221106/bruno221106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Estudante de Análise de Dados**
 
-Here are some ideas to get you started:
+Concluí minha formação em Análise de Dados pela TripleTen Brasil e venho desenvolvendo meus conhecimentos por meio de projetos práticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de trabalhar com dados, identificar padrões, interpretar informações e transformar análises em resultados que possam auxiliar na tomada de decisões.
+
+### 🛠️ Ferramentas e tecnologias
+
+- Python
+- SQL
+- Excel
+- Tableau
+- Power BI
+
+### 📊 Meus projetos
+
+**1. Projeto de Análise de Telecomunicações**
+
+Análise de dados de chamadas telefônicas para identificar indicadores operacionais, avaliar o desempenho dos operadores e encontrar oportunidades de melhoria.
+
+[Ver projeto](https://github.com/bruno221106/Projeto-TripleTen-Telecomunica-es)
+
+**2. Projeto de Teste A/B**
+
+Análise de um experimento A/B para avaliar o comportamento dos usuários, comparar grupos e verificar os resultados por meio de testes estatísticos.
+
+[Ver projeto](https://github.com/bruno221106/Projeto-TripleTen-Teste-A-B)
+
+**3. Projeto SQL – Análise de Dados**
+
+Projeto de análise utilizando SQL para explorar uma base de dados, realizar consultas e extrair informações relevantes.
+
+*Em desenvolvimento.*
+
+### 📫 Contato
+
+- **LinkedIn:** [Adicione aqui o link do seu perfil]
+- **GitHub:** [bruno221106](https://github.com/bruno221106)
+
+---
+
+Estou sempre buscando aprender, desenvolver novas habilidades e evoluir na área de Análise de Dados.
