@@ -36,7 +36,7 @@ Projeto de análise utilizando SQL para explorar uma base de dados, realizar con
 
 ### 📫 Contato
 
-- **LinkedIn:** [Adicione aqui o link do seu perfil]
+- **LinkedIn:** [www.linkedin.com/in/bruno-mussa-sala]
 - **GitHub:** [bruno221106](https://github.com/bruno221106)
 
 ---
