@@ -32,7 +32,7 @@ Análise de um experimento A/B para avaliar o comportamento dos usuários, compa
 
 Projeto de análise utilizando SQL para explorar uma base de dados, realizar consultas e extrair informações relevantes.
 
-*Em desenvolvimento.*
+[Ver projeto]()
 
 ### 📫 Contato
 
